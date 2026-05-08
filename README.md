@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**amenahabbood-a/amenahabbood-a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍🏫 About Me
+I'm Amenah Daham Abbood, a Computer Science lecturer and researcher interested in Artificial Intelligence, Deep Learning, and Smart Systems.
 
-Here are some ideas to get you started:
+## 🔬 Research Interests
+- Artificial Intelligence
+- Deep Learning
+- Machine Learning
+- Data Analysis
+- Smart Agriculture
+- Medical Image Processing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills
+- Python
+- TensorFlow
+- CNN Models
+- Data Visualization
+- Git & GitHub
+
+## 📚 Current Work
+- AI-based Smart Systems
+- Academic Research Projects
+
+## 📫 Contact
+- GitHub: https://github.com/amenahabbood-a
+
+---
+
+⭐ Always interested in research collaboration and academic innovation.
